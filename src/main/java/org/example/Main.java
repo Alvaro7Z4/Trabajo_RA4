@@ -15,6 +15,8 @@ public class Main {
                 Consultas12.consulta2(em, "Perro");
                 Consultas34.consulta3(em, 30.0);
                 Consultas34.consulta4(em, "Ana López", 4);
+                Consultas56.consulta5(em, 50.0);
+                Consultas56.consulta6(em, 1);
             } finally {
                 em.close();
             }
