@@ -13,6 +13,8 @@ public class Main {
             try {
                 Consultas12.consulta1(em);
                 Consultas12.consulta2(em, "Perro");
+                Consultas34.consulta3(em, 30.0);
+                Consultas34.consulta4(em, "Ana López", 4);
             } finally {
                 em.close();
             }
