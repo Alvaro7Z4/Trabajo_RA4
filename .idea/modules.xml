@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/Trabajo4.iml" filepath="$PROJECT_DIR$/.idea/Trabajo4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Trabajo_RA4/clinica-objectdb.iml" filepath="$PROJECT_DIR$/Trabajo_RA4/clinica-objectdb.iml" />
     </modules>
   </component>
 </project>
